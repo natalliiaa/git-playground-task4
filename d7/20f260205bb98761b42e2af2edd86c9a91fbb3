@@ -1,0 +1,19 @@
+README.md
+  s_e730b7309ad298::t_d895538db278db 14,17-24,29,33-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d720f260205bb98761b42e2af2edd86c9a91fbb3",
+  "prompts": {},
+  "sessions": {
+    "s_e730b7309ad298": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "468b0bf4-4ce0-4f8d-bfdf-bf6022b1360c",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Nataliia <nataliia@slateteams.com>"
+    }
+  }
+}
